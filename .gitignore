@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.DS_Store
+articles/*/outputs/
+articles/*/data/
+**/my_model.pkl
+raw_gists/**/.git/

@@ -1,0 +1,7 @@
+df1 = df.copy()
+df1.reset_index(inplace=True)
+m = Prophet(daily_seasonality=True)
+m.fit(df1)
+future = m.make_future_dataframe(periods=12, freq='MS')
+fcst = m.predict(future)
+fig = m.plot(fcst)

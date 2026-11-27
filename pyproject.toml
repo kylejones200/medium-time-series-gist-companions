@@ -1,0 +1,54 @@
+[project]
+name = "medium-time-series-gist-companions"
+version = "0.1.0"
+description = "Runnable companions for eight Medium time-series articles that embedded Gists"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+light = [
+  "numpy>=1.26",
+  "pandas>=2.1",
+  "matplotlib>=3.8",
+  "arrow>=1.3",
+  "pytz>=2024.1",
+]
+prophet = [
+  "medium-time-series-gist-companions[light]",
+  "prophet>=1.1.5",
+]
+tsfresh = [
+  "medium-time-series-gist-companions[light]",
+  "scikit-learn>=1.3",
+  "tsfresh>=0.20",
+]
+nixtla = [
+  "medium-time-series-gist-companions[light]",
+  "statsforecast>=1.7",
+]
+darts = [
+  "medium-time-series-gist-companions[light]",
+  "darts>=0.30",
+  "torch",
+  "pytorch-lightning",
+  "statsmodels>=0.14",
+]
+all = [
+  "medium-time-series-gist-companions[light,prophet,tsfresh,nixtla,darts]",
+]
+dev = [
+  "pytest>=8.0",
+  "medium-time-series-gist-companions[light]",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ts_gist_companions"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

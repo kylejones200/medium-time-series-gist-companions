@@ -1,0 +1,113 @@
+[
+  {
+    "post_id": "b4a61858fe49",
+    "title": "N-BEATS for Time Series Forecasting in Python",
+    "url": "https://medium.com/@kyle-t-jones/n-beats-for-time-series-forecasting-in-python-b4a61858fe49",
+    "slug": "n-beats-for-time-series-forecasting-in-python",
+    "gist_ids": [
+      "034b679e10c2fa9f6db0dfbdc1994541",
+      "9b04d03d1913d3a0945e059f7513af17",
+      "dff88bafacd4ef4dbe3b9225224538a0"
+    ]
+  },
+  {
+    "post_id": "b0f318365e9b",
+    "title": "Nixtla Suite for Time Series Forecasting with Python",
+    "url": "https://medium.com/@kyle-t-jones/nixtla-suite-for-time-series-forecasting-with-python-b0f318365e9b",
+    "slug": "nixtla-suite-for-time-series-forecasting-with-python",
+    "gist_ids": [
+      "4dc4ec70f6a0b3ffe47037d36013aa68",
+      "5126b754d983375a669d85702897e898",
+      "526595f57a64fbe383e1108e764c670f",
+      "c4f2aac74f5b7b9f6fda5290f637a88e"
+    ]
+  },
+  {
+    "post_id": "9c0c0fac537b",
+    "title": "Time series for solar power production with Prophet in Python",
+    "url": "https://medium.com/@kyle-t-jones/time-series-for-solar-power-production-with-prophet-9c0c0fac537b",
+    "slug": "time-series-for-solar-power-production-with-prophet-in-pytho",
+    "gist_ids": [
+      "15843f4f5ee9e76868d4382341ed954b",
+      "51fa81a1ffb565881728d4f012f89c41",
+      "c0a3ab95ee8bfcc8f7f0633d019a5ee4",
+      "ef2f3d1dc461efb9ed426c423f43b0b8"
+    ]
+  },
+  {
+    "post_id": "cc0fb7417a1f",
+    "title": "Time series for unemployment and natural gas using Prophet and Plotly in Python",
+    "url": "https://medium.com/@kyle-t-jones/time-series-for-unemployment-and-natural-gas-using-prophet-and-plotly-cc0fb7417a1f",
+    "slug": "time-series-for-unemployment-and-natural-gas-using-prophet-a",
+    "gist_ids": [
+      "8c31fd91795656d7eb54cb81a0cea19d",
+      "a940360df05431d32d0d323df0dc9e89"
+    ]
+  },
+  {
+    "post_id": "ac8ffc64b670",
+    "title": "Time Series manipulation with Pandas in Python",
+    "url": "https://medium.com/@kyle-t-jones/time-series-manipulation-with-pandas-in-python-ac8ffc64b670",
+    "slug": "time-series-manipulation-with-pandas-in-python",
+    "gist_ids": [
+      "08ea6d50cf46f82426b0d1c0442211b2",
+      "20a2aeb9f8f4fac692c84bbe7c3778db",
+      "3fe97b90364938ddb2b34d92bb597968",
+      "50a038b368452b3ef43d586a5cfacb54",
+      "58fccaea1b17818ab360161e7819fb83",
+      "79ce171cb40a3254022e25976111beaa",
+      "c1de72e1924c93300d3699d531333169"
+    ]
+  },
+  {
+    "post_id": "c4ee791f467c",
+    "title": "TSFresh for Time Series Feature Extraction in Python",
+    "url": "https://medium.com/@kyle-t-jones/tsfresh-for-time-series-feature-extraction-in-python-c4ee791f467c",
+    "slug": "tsfresh-for-time-series-feature-extraction-in-python",
+    "gist_ids": [
+      "0f318a3b635f71f52710f6e3ed1ddd25",
+      "28a6dab68fba9f45ee7f8c0f50a86702",
+      "4654f6cccb8654032f812b593c5efeda",
+      "4d767a19d542b6cd6b27f60198f66599",
+      "6080b509f830fdc260b29fd2a1a5fa59",
+      "68da58b408e148b2cb62a701be4a76c5",
+      "72d66ef6028477be50b8caca8de7f9d3",
+      "79780fccc5a997694e567dd254cc8393",
+      "c872ce48023259ae161e6277f54e79d6"
+    ]
+  },
+  {
+    "post_id": "05f2e08de508",
+    "title": "Using Arrow to wrangle dates and times in Python",
+    "url": "https://medium.com/@kyle-t-jones/using-arrow-to-wrangle-dates-and-times-in-python-05f2e08de508",
+    "slug": "using-arrow-to-wrangle-dates-and-times-in-python",
+    "gist_ids": [
+      "1899af0be71849f6dbd318458f7a8fb9",
+      "3a2e30bf50bce9dc501e622d896b102d",
+      "425261ff6b81795bc6e770c8f8d3a573",
+      "5b3816a934f81cc6d0bef720b46ea159",
+      "645407d110d85d400755e9809dc89865",
+      "aed89903166b15e8a44e3d863edb8206",
+      "b6b914f2cf3ab2ebc58acccd70ccd3d8",
+      "bb1d9bba6d979b7b7a504788624f9893",
+      "e4d6ddf4c67a1d7a65ed3d1f741e16ca",
+      "ff6a0f05e9f4f5ec721422256ce67f19"
+    ]
+  },
+  {
+    "post_id": "dc92e08c43e5",
+    "title": "Using Darts for Time Series Analysis in Python",
+    "url": "https://medium.com/@kyle-t-jones/using-darts-for-time-series-analysis-in-python-dc92e08c43e5",
+    "slug": "using-darts-for-time-series-analysis-in-python",
+    "gist_ids": [
+      "25e7692efc41f05390964f96ff0011dd",
+      "4898ad01cdd2ac2f33a737415e555240",
+      "5ca33a52a51ab5e738ec340b00183fe5",
+      "66bcf1a7a7514f32544c1c2478fc53db",
+      "8aa9f85f691335398f0193b6a9a34a7c",
+      "9cf8b17eac389a49317871f572d1759d",
+      "aee5d3f42d26fbb9564549c22707111b",
+      "bab5377ccb91460fb048d78d5b3a3fec"
+    ]
+  }
+]
